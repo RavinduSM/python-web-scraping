@@ -1,3 +1,6 @@
+import utils.http_session
+import utils.transport
+import utils.session
 from bs4 import BeautifulSoup
 import requests
 
